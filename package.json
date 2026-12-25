@@ -1,0 +1,47 @@
+{
+  "name": "agent-town",
+  "version": "0.1.0-alpha.3",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1",
+    "build": "next build",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "start": "next start --hostname 127.0.0.1"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "22.15.29",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "eslint": "10.17.0",
+    "eslint-config-next": "16.5.3",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.8.3",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
+  },
+  "packageManager": "pnpm@10.11.0",
+  "engines": {
+    "node": "^22.13.0 || ^24.0.0 || >=26.0.0"
+  },
+  "pnpm": {
+    "peerDependencyRules": {
+      "allowedVersions": {
+        "eslint-plugin-react@7.37.5>eslint": "10.17.0",
+        "eslint-plugin-import@2.32.0>eslint": "10.17.0",
+        "eslint-plugin-jsx-a11y@6.10.2>eslint": "10.17.0"
+      }
+    }
+  },
+  "license": "SEE LICENSE IN LICENSE"
+}
